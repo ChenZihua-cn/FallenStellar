@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<application xmlns="http://ns.adobe.com/air/application/3.1">
+    <id>cn.chenzihua.FallenStellar</id>
+    <versionNumber>1.0.0</versionNumber>
+    <filename>FallenStellar</filename>
+    <name>FallenStellar · 星落时分</name>
+    <initialWindow>
+        <content>FallenStellar.swf</content>
+        <title>FallenStellar · 星落时分</title>
+        <visible>true</visible>
+        <width>1080</width>
+        <height>680</height>
+        <minSize>810 510</minSize>
+    </initialWindow>
+</application>

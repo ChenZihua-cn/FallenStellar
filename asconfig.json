@@ -1,0 +1,10 @@
+{
+    "config": "air",
+    "compilerOptions": {
+        "output": "build/FallenStellar.swf",
+        "source-path": ["src"],
+        "static-link-runtime-shared-libraries": true
+    },
+    "files": ["src/Main.as"],
+    "application": "FallenStellar-app.xml"
+}
