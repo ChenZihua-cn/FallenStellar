@@ -1,13 +1,11 @@
 package {
     import flash.display.Sprite;
+    import flash.display.StageScaleMode;
     import flash.events.Event;
     import core.GameEngine;
-    import core.GameConfig;
 
-    [SWF(width="800", height="600", frameRate="60", backgroundColor="#000000")]
+    [SWF(width="1080", height="680", frameRate="30", backgroundColor="#101529")]
     public class Main extends Sprite {
-        private var gameEngine:GameEngine;
-
         public function Main() {
             if (stage) init();
             else addEventListener(Event.ADDED_TO_STAGE, init);
@@ -15,12 +13,10 @@ package {
 
         private function init(e:Event = null):void {
             removeEventListener(Event.ADDED_TO_STAGE, init);
-
-            // Initialize game engine
-            gameEngine = GameEngine.getInstance();
-            gameEngine.initialize();
-
-            trace("[FallenStellar] Game initialized");
+            stage.scaleMode = StageScaleMode.SHOW_ALL;
+            var game:GameEngine = GameEngine.getInstance();
+            addChild(game);
+            game.initialize();
         }
     }
 }

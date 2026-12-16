@@ -1,0 +1,16 @@
+.tools/
+build/
+bin/
+delivery/
+*.p12
+.env
+.env.*
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+.playwright-mcp/
+node_modules/
+art-source/
+saves/
+*.air
